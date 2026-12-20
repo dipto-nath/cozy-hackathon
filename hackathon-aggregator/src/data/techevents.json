@@ -1,28 +1,6 @@
 [
   {
-    "id": "114bf03a-7987-43bc-99ef-9c502bd66f4a",
-    "title": "droidCon India",
-    "event_date": "2026-11-20",
-    "location": "Bengaluru, India",
-    "url": "https://india.droidcon.com",
-    "category": "General Tech",
-    "platform_source": "confs.tech",
-    "fee_type": "Paid",
-    "mode": "Offline"
-  },
-  {
-    "id": "cf84b25b-6a70-4f95-a4c4-b49e33946d35",
-    "title": "Agentic Engineering Days Zurich",
-    "event_date": "2026-11-20",
-    "location": "Zurich, Switzerland",
-    "url": "https://www.agenticdays.com",
-    "category": "General Tech",
-    "platform_source": "confs.tech",
-    "fee_type": "Paid",
-    "mode": "Offline"
-  },
-  {
-    "id": "09cf7b52-1098-4799-942a-850a2f6c710e",
+    "id": "5a83a593-cde1-4841-b5ff-cc513291ce4b",
     "title": "flutterCon India",
     "event_date": "2026-11-21",
     "location": "Bangalore, India",
@@ -33,7 +11,7 @@
     "mode": "Offline"
   },
   {
-    "id": "bbfce72c-57c3-4bd1-a2ad-a1dfe171e9bf",
+    "id": "838f6979-99bc-4e2d-81b2-3c35d03c6595",
     "title": "WordCamp Bengaluru",
     "event_date": "2026-11-22",
     "location": "Bangalore, India",
@@ -44,7 +22,7 @@
     "mode": "Offline"
   },
   {
-    "id": "73617f14-025e-4325-83b9-6d0188870155",
+    "id": "bb3db4e0-2385-48bf-8ca7-2411598d4198",
     "title": "DDC .NET Developer Conference",
     "event_date": "2026-11-23",
     "location": "Cologne, Germany",
@@ -55,7 +33,7 @@
     "mode": "Offline"
   },
   {
-    "id": "0ccb6a37-d11a-453a-860d-0b6cc33b19f1",
+    "id": "0dc255ef-b3e5-44d2-8014-64353ce6ce85",
     "title": "XtremeAI Online Conference",
     "event_date": "2026-11-24",
     "location": "Virtual",
@@ -66,7 +44,7 @@
     "mode": "Online"
   },
   {
-    "id": "220031d8-6964-4298-a011-7e11c694037f",
+    "id": "710cbd86-9bab-4e5b-9e91-c6c4597c65c0",
     "title": "Big Data Europe",
     "event_date": "2026-11-24",
     "location": "Virtual",
@@ -77,7 +55,7 @@
     "mode": "Online"
   },
   {
-    "id": "ee4da3b7-a73a-44aa-84e1-ee5c6db038d7",
+    "id": "1d0e124e-90b1-46e8-a9f0-68a6ec57c579",
     "title": "AI World Congress",
     "event_date": "2026-11-25",
     "location": "London, U.K.",
@@ -88,7 +66,7 @@
     "mode": "Offline"
   },
   {
-    "id": "a54c9c2a-b9ba-4568-8440-efac76291cdf",
+    "id": "726a7985-c7d2-4e45-bf65-7626e48f11ab",
     "title": "WeAreDevelopers Conference India",
     "event_date": "2026-11-25",
     "location": "Bengaluru, India",
@@ -99,7 +77,7 @@
     "mode": "Offline"
   },
   {
-    "id": "8587ae8d-bf62-403c-8c78-cfa54d0aad08",
+    "id": "12bbf6ee-f448-4f76-ac22-e22794b52d5d",
     "title": "EdTech Conference",
     "event_date": "2026-11-26",
     "location": "London, U.K.",
@@ -110,7 +88,7 @@
     "mode": "Offline"
   },
   {
-    "id": "9cb66c8e-a7b7-430f-b632-b88a53fc26d5",
+    "id": "5d96fc30-86c1-4b10-940b-064289654858",
     "title": "SymfonyCon",
     "event_date": "2026-11-26",
     "location": "Warsaw, Poland",
@@ -121,7 +99,7 @@
     "mode": "Offline"
   },
   {
-    "id": "39807ecf-60eb-4266-a4f1-2a055ce924c2",
+    "id": "d27fc5d1-5395-4b20-ae73-af388fc7c46a",
     "title": "betterCode() Rust",
     "event_date": "2026-11-26",
     "location": "Virtual",
@@ -132,7 +110,7 @@
     "mode": "Online"
   },
   {
-    "id": "8f58efef-2e7b-4f2b-8bf7-6b8fbbc05469",
+    "id": "dc8baf86-1cbd-42e1-82d0-24c9dfd6eccf",
     "title": "Workplace Ninjas India",
     "event_date": "2026-11-27",
     "location": "Delhi, India",
@@ -143,7 +121,7 @@
     "mode": "Offline"
   },
   {
-    "id": "5183dd66-6f88-4645-ac1f-b2286dcd9a0a",
+    "id": "a59570cb-2cf9-4fc3-ae57-6f1709f37a5c",
     "title": "FOSS for All Conference",
     "event_date": "2026-11-28",
     "location": "Seoul, South Korea",
@@ -154,7 +132,7 @@
     "mode": "Offline"
   },
   {
-    "id": "f5f71f91-b61c-499c-ba0d-dc8c55125bdd",
+    "id": "742401dd-fe87-48a4-95d1-97f1fd0c3258",
     "title": "APIConf",
     "event_date": "2026-11-30",
     "location": "Virtual",
@@ -165,7 +143,7 @@
     "mode": "Online"
   },
   {
-    "id": "6eebb982-b088-4dd0-a00d-cc41e25e96cc",
+    "id": "d5c02e2c-cb5c-466a-beaf-168cb4ae7863",
     "title": "ESPC",
     "event_date": "2026-11-30",
     "location": "Amsterdam, Netherlands",
@@ -176,7 +154,7 @@
     "mode": "Offline"
   },
   {
-    "id": "2dfb2cce-4108-4da7-9844-934da1629198",
+    "id": "a610b2f4-4385-4176-8e41-59459e2067b9",
     "title": "DevOpsCon Munich",
     "event_date": "2026-11-30",
     "location": "Virtual",
@@ -187,7 +165,7 @@
     "mode": "Online"
   },
   {
-    "id": "0c1fa98c-3d44-4957-a30d-8b920c826b5b",
+    "id": "c0adfbbe-1954-4e67-ab62-d487c675200a",
     "title": "IT Security Summit Munich",
     "event_date": "2026-11-30",
     "location": "Virtual",
@@ -198,7 +176,7 @@
     "mode": "Online"
   },
   {
-    "id": "2dffb9cb-ed36-472b-b2e1-6c95b6f09311",
+    "id": "5c71dbf2-b3a7-409b-86c2-738c11455f98",
     "title": "Build It Summit",
     "event_date": "2026-12-01",
     "location": "Paris, France",
@@ -209,7 +187,7 @@
     "mode": "Offline"
   },
   {
-    "id": "b8b01c7f-1cb9-43d4-8218-ae1e7fcb8c17",
+    "id": "b6f3e9cb-505e-430f-acd6-a0fc9746b5b2",
     "title": "JakartaOne Livestream",
     "event_date": "2026-12-01",
     "location": "Virtual",
@@ -220,7 +198,7 @@
     "mode": "Online"
   },
   {
-    "id": "852f68b8-4b54-48f6-87d7-945878d9aca4",
+    "id": "b354956a-0f16-4572-96ae-66fb0fe82e7c",
     "title": "inside agile: Agile Leadership Conference",
     "event_date": "2026-12-01",
     "location": "Virtual",
@@ -231,7 +209,7 @@
     "mode": "Online"
   },
   {
-    "id": "c5439fd7-304a-4d14-9d6a-387f26e830b5",
+    "id": "4a0e4402-f4c2-4dec-ad2d-7f3890234fab",
     "title": "Tech Leader Summit",
     "event_date": "2026-12-02",
     "location": "Clearwater, FL, U.S.A.",
@@ -242,7 +220,7 @@
     "mode": "Offline"
   },
   {
-    "id": "bd9adad6-58f0-4024-800a-d2bcd00ee28d",
+    "id": "53fc91ac-b67a-49bf-ac33-0affa81b4134",
     "title": "Oh My Hack",
     "event_date": "2026-12-02",
     "location": "Warsaw, Poland",
@@ -253,7 +231,7 @@
     "mode": "Offline"
   },
   {
-    "id": "94a0548d-7e70-4329-bd04-bacc991499be",
+    "id": "ac78e59c-d5b3-4001-b9c1-e730088ccd0b",
     "title": "betterCode() PHP",
     "event_date": "2026-12-03",
     "location": "Virtual",
@@ -264,7 +242,7 @@
     "mode": "Online"
   },
   {
-    "id": "0adab437-fdfc-47c1-ac29-56cc6a11838f",
+    "id": "e8926327-2e01-48e1-8bac-642d22fde976",
     "title": "Write the Docs Australia",
     "event_date": "2026-12-03",
     "location": "Virtual",
@@ -275,7 +253,7 @@
     "mode": "Online"
   },
   {
-    "id": "286fee51-e815-48ef-a980-33a26ac38769",
+    "id": "f9228422-ff89-4b08-9f89-d01fb781e601",
     "title": "AI Coding Summit Berlin Edition",
     "event_date": "2026-12-04",
     "location": "Berlin, Germany",
@@ -286,7 +264,7 @@
     "mode": "Offline"
   },
   {
-    "id": "13b376d6-8a70-43fa-8689-9ae42366f11c",
+    "id": "c46068af-ce88-4928-9da2-4f296af92642",
     "title": "React Day Berlin",
     "event_date": "2026-12-04",
     "location": "Virtual",
@@ -297,7 +275,7 @@
     "mode": "Online"
   },
   {
-    "id": "bacbadc1-2b92-4b74-965e-86d9ae600f19",
+    "id": "7bb47abb-2af0-44a8-857b-19a422c8ae4d",
     "title": "PyConf",
     "event_date": "2026-12-04",
     "location": "San Francisco, CA, U.S.A.",
@@ -308,7 +286,7 @@
     "mode": "Offline"
   },
   {
-    "id": "ab1f3505-bc61-4867-8ebb-77ab88398bf2",
+    "id": "6598185e-8fc9-4338-bcb1-d133d3c8effc",
     "title": "AICD Summit",
     "event_date": "2026-12-05",
     "location": "Tunis, Tunisia",
@@ -319,7 +297,7 @@
     "mode": "Offline"
   },
   {
-    "id": "8e384d3b-3234-4650-bb0d-8e0aeac257cc",
+    "id": "5c90e295-cf8f-4e53-b128-a7c28cc3843e",
     "title": "DevFestMN",
     "event_date": "2026-12-05",
     "location": "Minneapolis, MN, U.S.A.",
@@ -330,7 +308,7 @@
     "mode": "Offline"
   },
   {
-    "id": "4f9652aa-8492-4d3e-875f-e315dfc152de",
+    "id": "41e1eee3-4867-4ac8-b889-fbdd779d6226",
     "title": "IT-Tage",
     "event_date": "2026-12-07",
     "location": "Frankfurt am Main, Germany",
@@ -341,7 +319,7 @@
     "mode": "Offline"
   },
   {
-    "id": "c54f8dde-0848-4125-a486-1c0705ad7570",
+    "id": "f08f565d-8c14-496c-bdf1-0d1d6f904f60",
     "title": "ArchConf",
     "event_date": "2026-12-07",
     "location": "Clearwater, FL, U.S.A.",
@@ -352,7 +330,7 @@
     "mode": "Offline"
   },
   {
-    "id": "f15a2e2f-0420-4cb7-a058-abb86e4e8c8f",
+    "id": "3a0cb063-4096-4b44-b27d-fb01ad0cb641",
     "title": "Conversations Roadshow: New York by CTO Craft",
     "event_date": "2026-12-08",
     "location": "New York, NY, U.S.A.",
@@ -363,7 +341,7 @@
     "mode": "Offline"
   },
   {
-    "id": "d7c581e7-5a9c-430a-951d-212efc941141",
+    "id": "38823a58-4f4c-409d-b3d6-e7884312ce2e",
     "title": "droidcon London",
     "event_date": "2026-12-09",
     "location": "London, U.K.",
@@ -374,7 +352,7 @@
     "mode": "Offline"
   },
   {
-    "id": "01f48d66-c3be-4de1-9eb9-7246f18bc288",
+    "id": "895ad68d-de54-48ff-8a2a-47ad365c3108",
     "title": "Great International AI Native Summit (GAINS)",
     "event_date": "2026-12-09",
     "location": "Bangalore, India",
@@ -385,7 +363,7 @@
     "mode": "Offline"
   },
   {
-    "id": "a106356c-fe63-422a-9dc4-fba05470659e",
+    "id": "c8af20b2-2d49-4b78-b956-195abd470545",
     "title": "AI for Developers",
     "event_date": "2026-12-17",
     "location": "Virtual",
@@ -396,7 +374,7 @@
     "mode": "Online"
   },
   {
-    "id": "d079e395-d694-4fec-a478-92916bbfbef1",
+    "id": "44e0c115-a1fd-47ee-be4c-7aaee88124c4",
     "title": "SciPy India",
     "event_date": "2026-12-19",
     "location": "Chennai, India",
@@ -407,7 +385,7 @@
     "mode": "Offline"
   },
   {
-    "id": "e35b1711-3d28-4f4f-8354-9a871850aec2",
+    "id": "b7c67741-2498-4fde-94a4-e36d3d12e121",
     "title": "AI Conf Asia",
     "event_date": "2027-01-09",
     "location": "Kathmandu, Nepal",
@@ -418,7 +396,7 @@
     "mode": "Offline"
   },
   {
-    "id": "5ec42b71-6d8d-498c-8576-2eadc4ae310a",
+    "id": "96d9034e-5ad3-4e75-aa96-61645ef5f8bd",
     "title": "M365 Con",
     "event_date": "2027-01-11",
     "location": "Virtual",
@@ -429,7 +407,7 @@
     "mode": "Online"
   },
   {
-    "id": "551b7323-087a-488c-b7b5-e2fa9c50d99f",
+    "id": "3ecfed85-0970-44a6-8389-b29c011f8a74",
     "title": "Upstream",
     "event_date": "2027-01-14",
     "location": "San Francisco, CA, U.S.A.",
@@ -440,7 +418,7 @@
     "mode": "Offline"
   },
   {
-    "id": "a6edc0b7-bc08-41b3-ac47-07726f789270",
+    "id": "d3f8a647-c3b9-4ba0-838c-ec5219f37406",
     "title": "JChampions Conference",
     "event_date": "2027-01-21",
     "location": "Virtual",
@@ -451,7 +429,7 @@
     "mode": "Online"
   },
   {
-    "id": "f6578991-2a21-4c65-bca5-f7417bd876d4",
+    "id": "9f314f14-6a66-4b0b-a34c-18319868a6cb",
     "title": "FUN OCaml",
     "event_date": "2027-01-25",
     "location": "Virtual",
@@ -462,7 +440,7 @@
     "mode": "Online"
   },
   {
-    "id": "2965800b-eb9d-460c-b163-6dd4fa04999c",
+    "id": "2e0d4bfd-1ddf-4f4e-ab0f-97f12621f702",
     "title": "3rd International Conference on Artificial Intelligence and Data Science",
     "event_date": "2027-02-01",
     "location": "Dubai, United Arab Emirates",
@@ -473,7 +451,7 @@
     "mode": "Offline"
   },
   {
-    "id": "8f49c23d-21dd-455c-b033-ea9438b166d5",
+    "id": "4ba067b3-2d22-420a-a237-0fbf7109c10a",
     "title": "ARCtic Conference",
     "event_date": "2027-02-02",
     "location": "Oulu, Finland",
@@ -484,7 +462,7 @@
     "mode": "Offline"
   },
   {
-    "id": "d1117faf-5393-4649-89da-4bcf6a3b0b17",
+    "id": "858198b8-1c5a-43a0-9883-2c58ffa02cb4",
     "title": "Daytona Compute",
     "event_date": "2027-02-03",
     "location": "San Francisco, CA, U.S.A.",
@@ -495,7 +473,7 @@
     "mode": "Offline"
   },
   {
-    "id": "44e7c1e1-5378-4b83-8f70-9d401095d544",
+    "id": "93d40623-41a1-424d-bc67-ad9ddb02e854",
     "title": "TechEx Global",
     "event_date": "2027-02-03",
     "location": "London, U.K.",
@@ -506,7 +484,7 @@
     "mode": "Offline"
   },
   {
-    "id": "cf9dbc76-8d80-4f30-b1cf-c3a76680177e",
+    "id": "5ba66991-69e4-46ce-8487-8d902e3d0b93",
     "title": "HalfStack Phoenix",
     "event_date": "2027-02-05",
     "location": "Phoenix, AZ, U.S.A.",
@@ -517,7 +495,7 @@
     "mode": "Offline"
   },
   {
-    "id": "9013a071-86fa-4c97-96d8-273b3979088a",
+    "id": "acfaed79-f341-42c0-a111-981a584be421",
     "title": "Developer Week",
     "event_date": "2027-02-09",
     "location": "Santa Clara, CA, U.S.A.",
@@ -528,7 +506,7 @@
     "mode": "Offline"
   },
   {
-    "id": "9d338a99-bda9-419f-861f-7abdefb5c8c8",
+    "id": "3bb7bb78-3da6-4b5d-966e-78d8a9e9b821",
     "title": "ProductWorld",
     "event_date": "2027-02-09",
     "location": "Santa Clara, CA, U.S.A.",
@@ -539,7 +517,7 @@
     "mode": "Offline"
   },
   {
-    "id": "536ae892-ddb8-4d0e-8502-f679d4c041e4",
+    "id": "40e6e9c2-a145-4d7d-afcf-0405fcbe6f73",
     "title": "Axe-con",
     "event_date": "2027-02-23",
     "location": "Virtual",
@@ -550,7 +528,7 @@
     "mode": "Online"
   },
   {
-    "id": "14565e11-a36e-481b-b47c-c8b066500a59",
+    "id": "347969fb-2b1d-45ca-9169-bef6714a4277",
     "title": "ConFoo Montreal",
     "event_date": "2027-02-24",
     "location": "Montreal, Canada",
@@ -561,7 +539,7 @@
     "mode": "Offline"
   },
   {
-    "id": "9ed12486-f616-45d0-94eb-8ae8ee1faa83",
+    "id": "2c21486d-8c80-4f4d-86db-952f312b310f",
     "title": "BASTA! Spring",
     "event_date": "2027-03-01",
     "location": "Virtual",
@@ -572,7 +550,7 @@
     "mode": "Online"
   },
   {
-    "id": "b8004c0b-369e-48bb-ae60-077b25a20430",
+    "id": "0ea6e606-8aed-49a3-9157-94d4a065b860",
     "title": "JavaLand",
     "event_date": "2027-03-01",
     "location": "Virtual",
@@ -583,7 +561,7 @@
     "mode": "Online"
   },
   {
-    "id": "0a1e3287-a21d-41d4-a4ab-8b5bd1857e8b",
+    "id": "0ae6a1bf-06a8-4723-989d-56964f6c308d",
     "title": "Mountain Camp",
     "event_date": "2027-03-02",
     "location": "Davos, Switzerland",
@@ -594,7 +572,7 @@
     "mode": "Offline"
   },
   {
-    "id": "aa288655-c5f2-4293-8632-6c636a296024",
+    "id": "a15505b3-46f9-48f6-8896-0fef2174e972",
     "title": "Test Automation Days",
     "event_date": "2027-03-03",
     "location": "Hilversum, Netherlands",
@@ -605,7 +583,7 @@
     "mode": "Offline"
   },
   {
-    "id": "20f8f5e2-d9d5-4666-be50-65357cb35ced",
+    "id": "13154c2c-29c9-4829-a37c-5a013dffcc75",
     "title": "Annual Global Summit on Artificial Intelligence and Machine Learning",
     "event_date": "2027-03-08",
     "location": "Barcelona, Spain",
@@ -616,7 +594,7 @@
     "mode": "Offline"
   },
   {
-    "id": "b422675e-26a5-4273-89dc-bc9deffe4caf",
+    "id": "5fb4660d-c16f-4c20-9e5b-2dd3dff70485",
     "title": "Voxxed Days Zürich",
     "event_date": "2027-03-09",
     "location": "Zurich, Switzerland",
@@ -627,7 +605,7 @@
     "mode": "Offline"
   },
   {
-    "id": "7c0505de-20d0-4c01-a825-00a153bc8a20",
+    "id": "9da6166d-f69b-4f88-974e-71b02db8435f",
     "title": "INTED",
     "event_date": "2027-03-09",
     "location": "Virtual",
@@ -638,7 +616,7 @@
     "mode": "Online"
   },
   {
-    "id": "a9348e54-df1e-40b8-bf0e-ca7f14de7cca",
+    "id": "9cdd54e6-6dd2-4c27-a222-38d59a4208be",
     "title": "inside agile: Product Owner Days",
     "event_date": "2027-03-10",
     "location": "Cologne, Germany",
@@ -649,7 +627,7 @@
     "mode": "Offline"
   },
   {
-    "id": "a65c8d1c-8b95-4585-96d6-f5106b8c2ad5",
+    "id": "09ae94c2-fb81-4bec-b54c-c6137a994e8e",
     "title": "Vuejs Amsterdam",
     "event_date": "2027-03-11",
     "location": "Amsterdam, Netherlands",
@@ -660,7 +638,7 @@
     "mode": "Offline"
   },
   {
-    "id": "eebb40e1-44e0-4361-9f0e-4ed0fdcd8738",
+    "id": "36ab7381-e163-4d73-abc9-cc7ded0463c9",
     "title": "JSWorld Conference",
     "event_date": "2027-03-12",
     "location": "Virtual",
@@ -671,7 +649,7 @@
     "mode": "Online"
   },
   {
-    "id": "97115bbb-6e52-4c45-84b3-a984bd05cf30",
+    "id": "3ee0e36a-978e-42a3-bbe2-c1aae83b58f4",
     "title": "CTO Craft Con: London",
     "event_date": "2027-03-15",
     "location": "London, U.K.",
@@ -682,7 +660,7 @@
     "mode": "Offline"
   },
   {
-    "id": "29e98539-c913-4c1f-a7a2-551c49a94136",
+    "id": "ddd1c9cd-0fd7-44b5-bd62-2d5064b0b3fc",
     "title": "Appdevcon",
     "event_date": "2027-03-16",
     "location": "Amsterdam, Netherlands",
@@ -693,7 +671,7 @@
     "mode": "Offline"
   },
   {
-    "id": "6f1cca67-42a0-4ca9-bdeb-d836764c4667",
+    "id": "bec642b5-f626-4a87-b045-265a9690db2f",
     "title": "GITEX AI LATAM",
     "event_date": "2027-03-16",
     "location": "São Paulo, Brazil",
@@ -704,7 +682,7 @@
     "mode": "Offline"
   },
   {
-    "id": "334774bb-977e-4cd2-923b-dd5bfc22b8cb",
+    "id": "75a9b804-a16a-40a2-9a2d-674a4c9fff1d",
     "title": "Dutch AI Conference",
     "event_date": "2027-03-16",
     "location": "Amsterdam, Netherlands",
@@ -715,7 +693,7 @@
     "mode": "Offline"
   },
   {
-    "id": "879c5bd2-37ba-4c6b-a445-fb54d162063f",
+    "id": "590f90aa-7d91-4f22-a1f3-9df90cd4609f",
     "title": "Webdevcon",
     "event_date": "2027-03-16",
     "location": "Amsterdam, Netherlands",
@@ -726,7 +704,7 @@
     "mode": "Offline"
   },
   {
-    "id": "caec45e3-068b-4fd7-8e1d-c6c071eb2427",
+    "id": "35575680-7b66-4013-81a3-e0eaebed4243",
     "title": "Dutch PHP Conference",
     "event_date": "2027-03-16",
     "location": "Amsterdam, Netherlands",
@@ -737,7 +715,7 @@
     "mode": "Offline"
   },
   {
-    "id": "d55f5e33-230d-4fd6-a7a5-926b46a10a49",
+    "id": "7b3e48fe-38ac-4fa5-a6fc-417043dfd2a4",
     "title": "Enterprise Private AI UAE",
     "event_date": "2027-03-17",
     "location": "Dubai, United Arab Emirates",
@@ -748,7 +726,7 @@
     "mode": "Offline"
   },
   {
-    "id": "ff3dad27-f854-4f87-be1b-c011c6dbe264",
+    "id": "ffe87819-b059-4f2a-81ba-038a16070e3b",
     "title": "betterCode() ArchDoc",
     "event_date": "2027-03-17",
     "location": "Virtual",
@@ -759,7 +737,7 @@
     "mode": "Online"
   },
   {
-    "id": "224bf692-8acf-47dc-99ae-8da41ab5bbe7",
+    "id": "4603aeff-5d65-4c2b-93ae-96acd6679eaf",
     "title": "International Conference on Artificial Intelligence and Machine Learning",
     "event_date": "2027-03-20",
     "location": "Barcelona, Spain",
@@ -770,7 +748,7 @@
     "mode": "Offline"
   },
   {
-    "id": "966a6664-fc00-4be0-9e17-3f87cd8b9b1e",
+    "id": "9a5b065a-d37f-43ab-8c8a-767dcbdd9973",
     "title": "PyCascades",
     "event_date": "2027-03-20",
     "location": "Virtual",
@@ -781,7 +759,7 @@
     "mode": "Online"
   },
   {
-    "id": "18ee8a96-cc9f-41ad-aae6-395e421afc80",
+    "id": "6fafec96-0f3f-43c9-b27d-f61f24c496bd",
     "title": "FOSS-LÄND x OpenChain",
     "event_date": "2027-03-22",
     "location": "Stuttgart, Germany",
@@ -792,7 +770,7 @@
     "mode": "Offline"
   },
   {
-    "id": "f007b108-e16a-421f-a5c7-1e99aeafdd04",
+    "id": "384ec7af-c053-4046-9127-35b993b50fd0",
     "title": "ParisTestConf",
     "event_date": "2027-03-23",
     "location": "Paris, France",
@@ -803,7 +781,7 @@
     "mode": "Offline"
   },
   {
-    "id": "77b43394-3a18-4c15-935d-d6d1b0b2f391",
+    "id": "4d96d1f6-621f-4e53-b411-5190fe13f092",
     "title": "Voxxed Days Amsterdam",
     "event_date": "2027-03-31",
     "location": "Amsterdam, Netherlands",
@@ -814,7 +792,7 @@
     "mode": "Offline"
   },
   {
-    "id": "4b05daed-087e-44ea-9e13-e796294ce060",
+    "id": "3384e38c-5633-41de-87f0-ebf1cadfaa8c",
     "title": "SCaLE",
     "event_date": "2027-04-01",
     "location": "Pasadena, CA, U.S.A.",
@@ -825,7 +803,7 @@
     "mode": "Offline"
   },
   {
-    "id": "50f5588f-56da-4b45-abae-8ee9760dcd25",
+    "id": "88f8c7e9-c470-4eab-afaf-c95fd973754b",
     "title": "SunSecCon",
     "event_date": "2027-04-01",
     "location": "Pasadena, CA, U.S.A.",
@@ -836,7 +814,7 @@
     "mode": "Offline"
   },
   {
-    "id": "7e00e09c-bcc8-4e52-ad55-ec5a3b4fbd42",
+    "id": "720cde02-7c7e-42c8-8c3f-257e8870f699",
     "title": "DevOpsDay LA",
     "event_date": "2027-04-02",
     "location": "Pasadena, CA, U.S.A.",
@@ -847,7 +825,7 @@
     "mode": "Offline"
   },
   {
-    "id": "7d159bea-1885-4e38-942d-38a449409671",
+    "id": "477485fa-59df-422d-9a3e-02b05f158350",
     "title": "ChurConf",
     "event_date": "2027-04-03",
     "location": "Seoul, South Korea",
@@ -858,7 +836,7 @@
     "mode": "Offline"
   },
   {
-    "id": "2df96f67-0b35-41cf-af8d-cafa50179293",
+    "id": "0e5c3962-38c4-4678-8d60-a5899bdfac1a",
     "title": "BSides Prague",
     "event_date": "2027-04-07",
     "location": "Prague, Czech Republic",
@@ -869,7 +847,7 @@
     "mode": "Offline"
   },
   {
-    "id": "04c725a0-2b4a-434e-bdd1-26b4ba64fa4c",
+    "id": "4bd3e9a8-c383-4f3f-8ed3-77d63b6057ed",
     "title": "Open Community Experience",
     "event_date": "2027-04-13",
     "location": "Brussels, Belgium",
@@ -880,7 +858,7 @@
     "mode": "Offline"
   },
   {
-    "id": "f2d0827a-b4cc-4e08-8eef-54b46c4fed1c",
+    "id": "dd638849-9f95-48af-b349-1351b1569263",
     "title": "betterCode() ABAP",
     "event_date": "2027-04-14",
     "location": "Virtual",
@@ -891,7 +869,7 @@
     "mode": "Online"
   },
   {
-    "id": "26448e25-9136-492a-b609-21c93e9ada6b",
+    "id": "5646fccf-b2f3-4096-bb39-5b4e7d2ca8d1",
     "title": "AI Coding Summit Asia",
     "event_date": "2027-04-15",
     "location": "Singapore, Singapore",
@@ -902,7 +880,7 @@
     "mode": "Offline"
   },
   {
-    "id": "35ac7e37-041f-454b-bda6-cf9dc0b5a931",
+    "id": "1ddb99f1-f7a7-4d3c-8305-83531e5dca2d",
     "title": "GENAIX: Global Generative & Agentic AI Summit",
     "event_date": "2027-04-15",
     "location": "Singapore, Singapore",
@@ -913,7 +891,7 @@
     "mode": "Offline"
   },
   {
-    "id": "da315199-a187-4f4f-a080-b5f808d43348",
+    "id": "3759a5da-58dc-4fd5-9544-7e5ea7845bff",
     "title": "React Summit Asia",
     "event_date": "2027-04-15",
     "location": "Singapore, Singapore",
@@ -924,7 +902,7 @@
     "mode": "Offline"
   },
   {
-    "id": "834655ff-7e98-4954-994a-59cd70f7bdca",
+    "id": "884cd14d-b820-4a7c-a383-59305beb638c",
     "title": "Digital Crafts Day",
     "event_date": "2027-04-16",
     "location": "Weiden, Germany",
@@ -935,7 +913,7 @@
     "mode": "Offline"
   },
   {
-    "id": "e18dd6c8-71ca-47bc-bab0-b99554025f80",
+    "id": "f410c4df-b1a9-4bf7-ad55-900067383487",
     "title": "Java Day Istanbul",
     "event_date": "2027-04-17",
     "location": "Istanbul, Turkey",
@@ -946,7 +924,7 @@
     "mode": "Offline"
   },
   {
-    "id": "6db2d8bf-54ea-4696-a775-3ac64a050934",
+    "id": "4105d8e0-9d62-4aeb-9d56-eaa4c89941aa",
     "title": "AiX Conference",
     "event_date": "2027-04-21",
     "location": "Newcastle-Upon-Tyne, U.K.",
@@ -957,7 +935,7 @@
     "mode": "Offline"
   },
   {
-    "id": "bd6d3a77-ace0-4531-8e5e-0e29476ea926",
+    "id": "b391e384-9ec1-4d08-bc46-7505e52f64fd",
     "title": "GITEX AI MEDITERRANEAN",
     "event_date": "2027-04-21",
     "location": "Rome, Italy",
@@ -968,7 +946,7 @@
     "mode": "Offline"
   },
   {
-    "id": "19f3b7de-778f-4a78-b842-a7dd53ac338c",
+    "id": "b0558b2a-0ff6-4370-92c4-eef1e066e9e8",
     "title": "CityAI by CityJS Conference",
     "event_date": "2027-04-21",
     "location": "London, U.K.",
@@ -979,7 +957,7 @@
     "mode": "Offline"
   },
   {
-    "id": "b9b6170c-cf00-45fa-b03d-bdf4ee5de175",
+    "id": "3fadf265-508c-49aa-b6b6-4b71caca55b8",
     "title": "Strategy Ateliers",
     "event_date": "2027-04-21",
     "location": "Lisbon, Portugal",
@@ -990,7 +968,7 @@
     "mode": "Offline"
   },
   {
-    "id": "3efa1395-99ab-4812-8afc-e4a854ca4b63",
+    "id": "4e458291-6005-479c-8dbe-4e3d2ac21fab",
     "title": "ELC Conference",
     "event_date": "2027-04-22",
     "location": "Prague, Czech Republic",
@@ -1001,7 +979,7 @@
     "mode": "Offline"
   },
   {
-    "id": "26bdcc98-2a38-462e-9fc6-ede3973f5a8e",
+    "id": "86f5ee85-a2de-451e-b24f-e71548ce0fde",
     "title": "STAREAST",
     "event_date": "2027-04-25",
     "location": "Virtual",
@@ -1012,7 +990,7 @@
     "mode": "Online"
   },
   {
-    "id": "053cd51e-911d-4c42-814e-d2020a77c515",
+    "id": "31d1f3cb-5349-4c93-862a-679ed0ffea59",
     "title": "JCON EUROPE",
     "event_date": "2027-04-26",
     "location": "Cologne, Germany",
@@ -1023,7 +1001,7 @@
     "mode": "Offline"
   },
   {
-    "id": "2a0577bb-5b19-4a88-8949-e07103a4c84c",
+    "id": "f21a0f2b-15ca-4677-917e-828ad96cfd1e",
     "title": "Great International Developer Summit (GIDS)",
     "event_date": "2027-04-27",
     "location": "Bangalore, India",
@@ -1034,7 +1012,7 @@
     "mode": "Offline"
   },
   {
-    "id": "66796223-7df1-451f-b431-93721d7bd617",
+    "id": "34fc61df-a82b-416e-a9aa-79ee72cbf3db",
     "title": "Mobile Makers",
     "event_date": "2027-04-30",
     "location": "Paris, France",
@@ -1045,7 +1023,7 @@
     "mode": "Offline"
   },
   {
-    "id": "15fd4f5d-8b45-46f0-b962-aa104b845dd2",
+    "id": "a5f873bf-46bf-4757-aaf7-1883c55b23cc",
     "title": "Enterprise AI Summit",
     "event_date": "2027-05-05",
     "location": "Portland, OR, U.S.A.",
@@ -1056,7 +1034,7 @@
     "mode": "Offline"
   },
   {
-    "id": "4f5a438a-a1cf-4202-8490-7a20d11f343c",
+    "id": "987cdffd-38c0-46ac-9d18-8d72a3f96e78",
     "title": "Re:Build",
     "event_date": "2027-05-05",
     "location": "London, U.K.",
@@ -1067,7 +1045,7 @@
     "mode": "Offline"
   },
   {
-    "id": "9b626a49-443b-461c-ad02-e7d02bd9cfc0",
+    "id": "e02d2365-65c0-48d7-a390-cf6cea875820",
     "title": "JAX",
     "event_date": "2027-05-10",
     "location": "Virtual",
@@ -1078,7 +1056,7 @@
     "mode": "Online"
   },
   {
-    "id": "60d1935e-d7f1-4b74-8779-c9c6fece4112",
+    "id": "15c515ad-c683-4ca9-a8d1-64572564bcb4",
     "title": "EuroSTAR Conference",
     "event_date": "2027-05-11",
     "location": "Copenhagen, Denmark",
@@ -1089,7 +1067,7 @@
     "mode": "Offline"
   },
   {
-    "id": "2f7ad990-1192-42e7-85c9-451ad5fb4e25",
+    "id": "00f6f8cc-4f30-423d-b25b-32f72f7a7c53",
     "title": "UXLx: User Experience Lisbon",
     "event_date": "2027-05-11",
     "location": "Lisbon, Portugal",
@@ -1100,7 +1078,7 @@
     "mode": "Offline"
   },
   {
-    "id": "7a45d904-89cf-426e-9058-dffafbf58139",
+    "id": "41fe96fe-226c-440e-abc6-ec0872f4ed5a",
     "title": "Agentic Ateliers",
     "event_date": "2027-05-13",
     "location": "Berlin, Germany",
@@ -1111,7 +1089,7 @@
     "mode": "Offline"
   },
   {
-    "id": "350e3756-49ac-4cce-be28-a768bb3117a2",
+    "id": "4a951765-9d5b-4252-8deb-a66fde1d4b54",
     "title": "Leadership Ateliers",
     "event_date": "2027-05-20",
     "location": "Amsterdam, Netherlands",
@@ -1122,7 +1100,7 @@
     "mode": "Offline"
   },
   {
-    "id": "dc56bbe2-9cc3-4a20-80ca-f54f055788f0",
+    "id": "e6d61d33-8cd0-4512-8da0-86b6a82806e7",
     "title": "JSNation",
     "event_date": "2027-05-21",
     "location": "Amsterdam, Netherlands",
@@ -1133,7 +1111,7 @@
     "mode": "Offline"
   },
   {
-    "id": "af9fc9c8-92bf-40c1-a515-3751b2ba2904",
+    "id": "12bd2f8b-3161-40a2-ac6d-e6e16946dd31",
     "title": "React Summit",
     "event_date": "2027-05-21",
     "location": "Amsterdam, Netherlands",
@@ -1144,7 +1122,7 @@
     "mode": "Offline"
   },
   {
-    "id": "9015f05b-2ace-4553-ac24-dcd4d414c237",
+    "id": "9f45c460-2c23-421d-9642-9762d1b20875",
     "title": "DevOpsCon San Diego",
     "event_date": "2027-05-24",
     "location": "Virtual",
@@ -1155,7 +1133,7 @@
     "mode": "Online"
   },
   {
-    "id": "a3ce8eb5-8b4d-43bd-bfdf-dad9111fbb81",
+    "id": "1f4440fb-9d09-493b-92b4-2d8ea63a15b8",
     "title": "International JavaScript Conference San Diego",
     "event_date": "2027-05-24",
     "location": "Virtual",
@@ -1166,7 +1144,7 @@
     "mode": "Online"
   },
   {
-    "id": "796b650d-1956-4949-82f6-7217ce8e8352",
+    "id": "e6bdb733-ea36-4034-b2db-3ca5f6611a09",
     "title": "GITEX AI SERBIA",
     "event_date": "2027-05-26",
     "location": "Belgrade, Serbia",
@@ -1177,7 +1155,7 @@
     "mode": "Offline"
   },
   {
-    "id": "bc542613-6aad-42df-ba26-47fbc4231edc",
+    "id": "4def9a58-0398-4ab0-b014-d44cc5020f24",
     "title": "Unhacked 360 Germany: FutureSec Summit",
     "event_date": "2027-05-31",
     "location": "Berlin, Germany",
@@ -1188,7 +1166,7 @@
     "mode": "Offline"
   },
   {
-    "id": "bb318157-115b-4d85-b012-44e9872194cb",
+    "id": "f175370c-ce64-409b-ae83-3d96863a8f73",
     "title": "Devworld Conference",
     "event_date": "2027-06-03",
     "location": "Virtual",
@@ -1199,7 +1177,7 @@
     "mode": "Online"
   },
   {
-    "id": "04abfedd-86f1-4ac1-88f2-4e553da40ba2",
+    "id": "d1b2806b-b749-43c6-8344-d00eaa90ee42",
     "title": "AI Con USA",
     "event_date": "2027-06-06",
     "location": "Virtual",
@@ -1210,7 +1188,7 @@
     "mode": "Online"
   },
   {
-    "id": "936c3466-0071-449c-bd63-e6e7e42d6cbd",
+    "id": "eec75339-9732-4d74-a7f8-94fc7ac3793e",
     "title": "API Conference London",
     "event_date": "2027-06-07",
     "location": "Virtual",
@@ -1221,7 +1199,7 @@
     "mode": "Online"
   },
   {
-    "id": "029ceba3-80a5-4659-8eba-4aa9b6939401",
+    "id": "701ea87a-b6e4-47c9-9245-1cb4d8ba8dad",
     "title": "DevOpsCon London",
     "event_date": "2027-06-07",
     "location": "Virtual",
@@ -1232,7 +1210,7 @@
     "mode": "Online"
   },
   {
-    "id": "f3634178-bba8-4c9f-a7db-38e7ffd1706a",
+    "id": "aaab5685-641f-4e1a-bd18-4512d23f6885",
     "title": "International JavaScript Conference London",
     "event_date": "2027-06-07",
     "location": "Virtual",
@@ -1243,7 +1221,7 @@
     "mode": "Online"
   },
   {
-    "id": "4bb96422-cde4-4a40-9967-27ab8c9a2b3f",
+    "id": "1431b429-8d01-4995-907e-eb1a20a150df",
     "title": "International Conference on Robotics, Artificial Intelligence and Autonomous Systems",
     "event_date": "2027-06-09",
     "location": "Singapore, Singapore",
@@ -1254,7 +1232,7 @@
     "mode": "Offline"
   },
   {
-    "id": "f84c4886-1a58-4b78-9874-789f82552ee7",
+    "id": "e6125e48-3f9c-4b9a-a977-d7f480c475de",
     "title": "enterJS",
     "event_date": "2027-06-09",
     "location": "Cologne, Germany",
@@ -1265,7 +1243,7 @@
     "mode": "Offline"
   },
   {
-    "id": "afbf1183-bbd2-483c-bbb9-71e0fcfc8cfa",
+    "id": "e6a1f0e2-4df9-4810-a0d9-1611730e6303",
     "title": "International Conference on Cybersecurity, AI & Future Digital Infrastructure",
     "event_date": "2027-06-09",
     "location": "Singapore, Singapore",
@@ -1276,7 +1254,7 @@
     "mode": "Offline"
   },
   {
-    "id": "262d05b4-4f05-42ae-9050-504e9e7d7a0c",
+    "id": "00c4b68d-b72c-4977-b8c8-bfcefbcf19dd",
     "title": "AI in Production",
     "event_date": "2027-06-10",
     "location": "Newcastle-Upon-Tyne, U.K.",
@@ -1287,7 +1265,7 @@
     "mode": "Offline"
   },
   {
-    "id": "e2621b09-9d1a-4e28-ad33-50d64ed6f48f",
+    "id": "7276a657-5bb0-4f24-af70-ef42ebba0206",
     "title": "GopherCon Europe + HeyAI",
     "event_date": "2027-06-14",
     "location": "Berlin, Germany",
@@ -1298,7 +1276,7 @@
     "mode": "Offline"
   },
   {
-    "id": "70c657a5-15ca-42fc-b832-7cefbecb815f",
+    "id": "80881a2c-24a4-478f-bcaa-041123700f45",
     "title": "DevOpsCon Berlin",
     "event_date": "2027-06-14",
     "location": "Virtual",
@@ -1309,7 +1287,7 @@
     "mode": "Online"
   },
   {
-    "id": "823d9864-0b82-4e39-b48f-2059c480d3ea",
+    "id": "f5e423ad-cafd-4a62-90c9-6ea1fe2cb919",
     "title": "Nürnberg Digital Festival",
     "event_date": "2027-06-14",
     "location": "Virtual",
@@ -1320,7 +1298,7 @@
     "mode": "Online"
   },
   {
-    "id": "8994ef9c-f15c-452d-93e1-d7cd58121311",
+    "id": "1c23c2ef-4c0a-40f1-831d-fa12ac7685a1",
     "title": "webinale Berlin",
     "event_date": "2027-06-14",
     "location": "Virtual",
@@ -1331,7 +1309,7 @@
     "mode": "Online"
   },
   {
-    "id": "a02548b5-7f3f-4139-980d-e0197bdc9473",
+    "id": "6079c7ca-5a7a-4306-8bd8-38cf7c8f37a6",
     "title": "International PHP Conference Berlin",
     "event_date": "2027-06-14",
     "location": "Virtual",
@@ -1342,7 +1320,7 @@
     "mode": "Online"
   },
   {
-    "id": "af08ec12-9db6-4e2a-bf2d-5e2e91edbaa0",
+    "id": "041756d4-c0d7-4f04-b0d1-46e7bea3060e",
     "title": "IT Security Summit Berlin",
     "event_date": "2027-06-14",
     "location": "Virtual",
@@ -1353,7 +1331,7 @@
     "mode": "Online"
   },
   {
-    "id": "f16ddaac-a3a7-4219-bb84-a3b8fbaf6de8",
+    "id": "d83f968e-69ee-4d69-b12d-f9ae6a01d7d2",
     "title": "Accelerate Tomorrow AI Summit",
     "event_date": "2027-06-15",
     "location": "Berlin, Germany",
@@ -1364,7 +1342,7 @@
     "mode": "Offline"
   },
   {
-    "id": "2fb0dccf-8197-4c04-8dce-091ef52c8cd8",
+    "id": "734d5028-c730-4672-885b-15df1e7602c3",
     "title": "Data Centre North America",
     "event_date": "2027-06-16",
     "location": "San Jose, CA, U.S.A.",
@@ -1375,7 +1353,7 @@
     "mode": "Offline"
   },
   {
-    "id": "f9c0f552-f1e2-4759-b677-bb221c84def7",
+    "id": "df937c72-6418-4763-9f6d-f5a1908272f8",
     "title": "TechEx North America",
     "event_date": "2027-06-16",
     "location": "San Jose, CA, U.S.A.",
@@ -1386,7 +1364,7 @@
     "mode": "Offline"
   },
   {
-    "id": "7b5c9da7-35bd-471f-a455-c929a0f05bbe",
+    "id": "c8e5e00a-836a-472b-9292-112cfc72eb9b",
     "title": "VibeKode Munich",
     "event_date": "2027-06-21",
     "location": "Virtual",
@@ -1397,7 +1375,7 @@
     "mode": "Online"
   },
   {
-    "id": "29341268-a0e0-40a4-b74f-626f9eee497b",
+    "id": "6ffba027-b21e-4ebd-8c6e-5a1093f66c1f",
     "title": "Annual Global Summit on Robotics, AI and Machine Learning",
     "event_date": "2027-09-15",
     "location": "Rome, Italy",
@@ -1408,7 +1386,7 @@
     "mode": "Offline"
   },
   {
-    "id": "bbd1132f-f19f-4b6d-8274-31d4b7b0d31e",
+    "id": "9ea7186b-f10c-4c03-a426-218939b88bde",
     "title": "BASTA! Fall",
     "event_date": "2027-09-27",
     "location": "Virtual",
@@ -1419,7 +1397,7 @@
     "mode": "Online"
   },
   {
-    "id": "f3327a86-4fa4-40f5-bfe9-535da23b2961",
+    "id": "84016e1b-acce-4903-a06c-e348e8ec301d",
     "title": "JAX London",
     "event_date": "2027-10-04",
     "location": "Virtual",
@@ -1430,7 +1408,7 @@
     "mode": "Online"
   },
   {
-    "id": "242a1ca4-0f88-4065-a76f-c6b20adc34e6",
+    "id": "e23afbfa-1c25-4112-a2f4-f433ee3bc71f",
     "title": "Artificial Intelligence",
     "event_date": "2027-10-18",
     "location": "Barcelona, Spain",
@@ -1441,7 +1419,7 @@
     "mode": "Offline"
   },
   {
-    "id": "85d60fbf-7612-4517-9eb2-5098266d5747",
+    "id": "e86af0f3-02f8-4e71-b5e0-46f90c1cfd37",
     "title": "W-JAX",
     "event_date": "2027-11-08",
     "location": "Virtual",
@@ -1452,7 +1430,7 @@
     "mode": "Online"
   },
   {
-    "id": "e4f048c9-958f-4d49-9fa4-b5d2a5841941",
+    "id": "2d4670e8-a6bb-45d0-881a-6b424ee9aa37",
     "title": "International JavaScript Conference Munich",
     "event_date": "2027-11-15",
     "location": "Virtual",
@@ -1463,7 +1441,7 @@
     "mode": "Online"
   },
   {
-    "id": "379aca60-dc6f-4065-a82e-85b3b4a57530",
+    "id": "956fc365-7cad-4c19-819a-76faa1209820",
     "title": "webinale Munich",
     "event_date": "2027-11-15",
     "location": "Virtual",
@@ -1474,7 +1452,7 @@
     "mode": "Online"
   },
   {
-    "id": "6916ce73-fc7f-493c-b790-5b55bde06b0e",
+    "id": "abf665b8-44a1-4bfc-88b6-9d9f25947ee6",
     "title": "International PHP Conference Munich",
     "event_date": "2027-11-15",
     "location": "Virtual",
@@ -1485,7 +1463,7 @@
     "mode": "Online"
   },
   {
-    "id": "c614328b-ba4a-4c16-8a6b-c398c4c2df96",
+    "id": "c0b61f0a-5f3e-4fca-b2d8-25779b2b84ca",
     "title": "IT Security Summit Munich",
     "event_date": "2027-12-06",
     "location": "Virtual",
